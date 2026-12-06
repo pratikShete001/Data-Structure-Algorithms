@@ -4,11 +4,11 @@ A collection of data structure and algorithm examples implemented primarily in C
 
 ## Topics and examples
 
-- [Arrays](Arrays/README.md) — reserved for array examples (none are currently implemented).
+- [Arrays](Arrays/README.md) — binary and linear search.
 - [Linked Lists](Linked-Lists/README.md) — singly, doubly, and circular linked lists.
 - [Stacks](Stacks/README.md) — stack implementation and infix-to-postfix conversion.
 - [Queues](Queues/README.md) — array, linked-list, stack-based, circular queue, and deque examples.
-- [Sorting](Sorting/README.md) — quick sort and merge sort.
+- [Sorting](Sorting/README.md) — bubble, insertion, merge, quick, and selection sort.
 - [Trees](Tree/README.md) — binary tree traversals, BST, and AVL tree operations.
 
 ## Repository structure
